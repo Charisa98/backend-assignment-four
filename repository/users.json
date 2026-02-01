@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1769029356726,
+    "name": "Jumoke",
+    "age": 26,
+    "gender": "F",
+    "dateAdded": "2026-01-21T21:02:36.726Z"
+  },
+  {
+    "id": 1769029406835,
+    "name": "Jasmine",
+    "age": 56,
+    "gender": "F",
+    "dateAdded": "2026-01-21T21:03:26.835Z"
+  },
+  {
+    "id": 1769277633275,
+    "name": "Gabriel",
+    "age": 46,
+    "gender": "M",
+    "dateAdded": "2026-01-24T18:00:33.275Z"
+  },
+  {
+    "id": 1769277970197,
+    "name": "Williams",
+    "age": 46,
+    "gender": "M",
+    "dateAdded": "2026-01-24T18:06:10.197Z"
+  },
+  {
+    "id": 1769632934739,
+    "name": "New Johnny",
+    "age": 49,
+    "gender": "M",
+    "dateAdded": "2026-01-28T20:42:14.739Z"
+  },
+  {
+    "id": 1769863068710,
+    "name": "Lawason",
+    "age": 49,
+    "gender": " M",
+    "dateAdded": "2026-01-31T12:37:48.710Z"
+  },
+  {
+    "id": 1769863174828,
+    "name": "Troy",
+    "age": 49,
+    "gender": "M",
+    "dateAdded": "2026-01-31T12:39:34.828Z",
+    "address": "15, Nelson way, London, United kingdom"
+  },
+  {
+    "id": 1769867707777,
+    "name": "Fedrick",
+    "age": 50,
+    "gender": "M",
+    "dateAdded": "2026-01-31T13:55:07.777Z"
+  },
+  {
+    "id": 1769940034613,
+    "name": "Charisa",
+    "age": 28,
+    "gender": "F",
+    "dateAdded": "2026-02-01T10:00:34.613Z"
+  },
+  {
+    "id": 1769940177170,
+    "name": "Opeyemi Oluwaseun",
+    "age": 28,
+    "gender": "F",
+    "dateAdded": "2026-02-01T10:02:57.170Z"
+  },
+  {
+    "id": 1769940424423,
+    "name": "Alice",
+    "age": 25,
+    "gender": "F",
+    "dateAdded": "2026-02-01T10:07:04.423Z"
+  },
+  {
+    "id": 1769940496414,
+    "name": "Wonder",
+    "age": 19,
+    "gender": "M",
+    "dateAdded": "2026-02-01T10:08:16.414Z"
+  },
+  {
+    "id": 1769940686953,
+    "name": "Willams Damola",
+    "age": 31,
+    "dateAdded": "2026-02-01T10:11:26.953Z"
+  },
+  {
+    "id": 1769940777693,
+    "name": "Willams Favour",
+    "age": 18,
+    "gender": "F",
+    "dateAdded": "2026-02-01T10:12:57.693Z"
+  },
+  {
+    "id": 1769940990113,
+    "name": "Badejo tolu",
+    "age": 56,
+    "gender": "M",
+    "dateAdded": "2026-02-01T10:16:30.113Z"
+  },
+  {
+    "id": 1769941377409,
+    "name": "Badejo tolu",
+    "age": 56,
+    "gender": "M",
+    "dateAdded": "2026-02-01T10:22:57.409Z"
+  },
+  {
+    "id": 1769941651254,
+    "name": "Olushola",
+    "age": 34,
+    "gender": "M",
+    "dateAdded": "2026-02-01T10:27:31.254Z"
+  }
+]
